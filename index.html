@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WL Company | Soluciones Digitales</title>
+<meta name="description" content="Diseñamos sitios web profesionales que impulsan tu negocio. Páginas modernas, seguras y optimizadas para convertir visitantes en clientes.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Icon font (Font Awesome) para los íconos de servicios y contacto -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <!-- LOGO: reemplaza assets/logo.png por tu logo real -->
+      <img src="logowlcompany.png" alt="WL Company" class="brand-logo" onerror="this.src='assets/logo-placeholder.svg'">
+      <span class="brand-name">WL <strong>COMPANY</strong></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a href="#contacto" class="btn btn-primary btn-small header-cta">Solicitar servicio</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">Transforma tu presencia online</p>
+      <h1 class="hero-title">Impulsa tu<br><span class="text-gradient">negocio</span></h1>
+      <p class="hero-sub">
+        Páginas web profesionales que generan resultados. En <strong>WL Company</strong>
+        creamos soluciones digitales a la medida de tu negocio para atraer clientes,
+        aumentar tu credibilidad y hacer crecer tu marca.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+        <a id="hero-whatsapp" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Escríbenos por WhatsApp
+        </a>
+      </div>
+
+      <ul class="feature-pills">
+        <li><i class="fa-solid fa-bullseye"></i> Diseños modernos</li>
+        <li><i class="fa-solid fa-rocket"></i> Más visibilidad</li>
+        <li><i class="fa-solid fa-arrow-trend-up"></i> Enfocados en convertir</li>
+        <li><i class="fa-solid fa-shield-halved"></i> Sitios seguros</li>
+        <li><i class="fa-solid fa-headset"></i> Soporte y asesoría</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="device device-laptop">
+        <div class="device-screen">
+          <div class="mock-nav">
+            <span class="mock-logo">WL</span>
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mock-hero">
+            <div class="mock-line w-70"></div>
+            <div class="mock-line w-50"></div>
+            <div class="mock-btn"></div>
+          </div>
+        </div>
+      </div>
+      <div class="device device-phone">
+        <div class="device-screen">
+          <div class="mock-line w-60 light"></div>
+          <div class="mock-line w-40 light"></div>
+          <div class="mock-btn small"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="services" id="servicios">
+  <div class="container">
+    <p class="eyebrow eyebrow-dark center">Lo que hacemos</p>
+    <h2 class="section-title center">Nuestros servicios</h2>
+    <p class="section-sub center">
+      Cada proyecto incluye exactamente lo que tu negocio necesita para destacar online.
+    </p>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-display"></i></div>
+        <h3>Páginas web a medida</h3>
+        <p>Diseños únicos, profesionales y responsivos, creados desde cero para tu marca y tus objetivos.</p>
+        <ul class="service-list">
+          <li>Diseño 100% personalizado</li>
+          <li>Adaptado a móvil, tablet y desktop</li>
+          <li>Carga rápida y optimizada</li>
+        </ul>
+        <button class="btn btn-outline btn-block service-cta" data-service="Páginas web a medida">
+          Solicitar servicio
+        </button>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h3>Tiendas online</h3>
+        <p>Vende tus productos las 24 horas del día, de forma segura, sencilla y efectiva.</p>
+        <ul class="service-list">
+          <li>Catálogo y carrito de compras</li>
+          <li>Pagos en línea integrados</li>
+          <li>Gestión de inventario</li>
+        </ul>
+        <button class="btn btn-outline btn-block service-cta" data-service="Tienda online">
+          Solicitar servicio
+        </button>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <h3>SEO básico</h3>
+        <p>Optimizamos tu web para que los clientes correctos te encuentren fácilmente en Google.</p>
+        <ul class="service-list">
+          <li>Optimización de contenido y etiquetas</li>
+          <li>Mejor posicionamiento local</li>
+          <li>Reportes de visibilidad</li>
+        </ul>
+        <button class="btn btn-outline btn-block service-cta" data-service="SEO básico">
+          Solicitar servicio
+        </button>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+        <h3>Mantenimiento</h3>
+        <p>Actualizaciones, copias de seguridad y soporte técnico para que tu web siempre funcione bien.</p>
+        <ul class="service-list">
+          <li>Actualizaciones periódicas</li>
+          <li>Copias de seguridad automáticas</li>
+          <li>Soporte técnico continuo</li>
+        </ul>
+        <button class="btn btn-outline btn-block service-cta" data-service="Mantenimiento">
+          Solicitar servicio
+        </button>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+        <h3>Integración con redes</h3>
+        <p>Conectamos tu web con tus redes sociales y herramientas para potenciar tu presencia digital.</p>
+        <ul class="service-list">
+          <li>Botones y feeds de redes sociales</li>
+          <li>Conexión con WhatsApp Business</li>
+          <li>Herramientas de marketing</li>
+        </ul>
+        <button class="btn btn-outline btn-block service-cta" data-service="Integración con redes">
+          Solicitar servicio
+        </button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner">
+  <div class="container cta-banner-inner reveal">
+    <div class="cta-banner-icon"><i class="fa-solid fa-rocket"></i></div>
+    <div class="cta-banner-text">
+      <h2>Haz que tu negocio <span class="text-gradient">destaque</span></h2>
+      <p>Tu página web es tu mejor vendedor. Nosotros la hacemos posible.</p>
+    </div>
+    <a id="banner-whatsapp" href="#" target="_blank" rel="noopener" class="btn btn-primary">¡Empecemos hoy!</a>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section class="process" id="proceso">
+  <div class="container">
+    <p class="eyebrow eyebrow-dark center">Cómo trabajamos</p>
+    <h2 class="section-title center">Nuestro proceso</h2>
+
+    <div class="process-track">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <i class="fa-solid fa-comments process-icon"></i>
+        <h3>Escucha</h3>
+        <p>Entendemos tu negocio y objetivos.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">02</div>
+        <i class="fa-solid fa-clipboard-list process-icon"></i>
+        <h3>Planificación</h3>
+        <p>Diseñamos la mejor estrategia para ti.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">03</div>
+        <i class="fa-solid fa-pen-nib process-icon"></i>
+        <h3>Diseño</h3>
+        <p>Creamos un sitio atractivo, funcional y a medida.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">04</div>
+        <i class="fa-solid fa-rocket process-icon"></i>
+        <h3>Lanzamiento</h3>
+        <p>Publicamos tu web y la hacemos visible.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">05</div>
+        <i class="fa-solid fa-arrow-trend-up process-icon"></i>
+        <h3>Crecimiento</h3>
+        <p>Te acompañamos para que sigas creciendo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contact" id="contacto">
+  <div class="container contact-inner">
+
+    <div class="contact-copy reveal">
+      <p class="eyebrow">¿Listo para llevar tu negocio al siguiente nivel?</p>
+      <h2 class="section-title">Contáctanos y recibe una asesoría sin costo</h2>
+
+      <div class="contact-info-list">
+        <a class="contact-info-item" href="mailto:wlcompanypage@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          <span>wlcompanypage@gmail.com</span>
+        </a>
+        <a class="contact-info-item" id="contact-whatsapp-1" href="#" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>+1 (829) 432-9384</span>
+        </a>
+        <a class="contact-info-item" href="https://instagram.com/wlcompanypage" target="_blank" rel="noopener">
+          <i class="fa-brands fa-instagram"></i>
+          <span>@wlcompanypage</span>
+        </a>
+      </div>
+
+      <ul class="trust-list">
+        <li><i class="fa-solid fa-globe"></i> Sitios web profesionales</li>
+        <li><i class="fa-solid fa-shield-halved"></i> Seguridad y confianza</li>
+        <li><i class="fa-solid fa-arrow-trend-up"></i> Resultados que impulsan tu negocio</li>
+      </ul>
+    </div>
+
+    <form class="contact-form reveal" id="contact-form">
+      <h3>Solicita tu servicio</h3>
+      <p class="contact-form-sub">Completa el formulario y enviaremos tu solicitud directo a nuestro WhatsApp.</p>
+
+      <label for="cf-name">Nombre</label>
+      <input type="text" id="cf-name" name="name" placeholder="Tu nombre" required>
+
+      <label for="cf-service">Servicio de interés</label>
+      <select id="cf-service" name="service" required>
+        <option value="" disabled selected>Selecciona un servicio</option>
+        <option value="Páginas web a medida">Páginas web a medida</option>
+        <option value="Tienda online">Tienda online</option>
+        <option value="SEO básico">SEO básico</option>
+        <option value="Mantenimiento">Mantenimiento</option>
+        <option value="Integración con redes">Integración con redes</option>
+        <option value="Otro / no estoy seguro">Otro / no estoy seguro</option>
+      </select>
+
+      <label for="cf-message">Cuéntanos sobre tu proyecto</label>
+      <textarea id="cf-message" name="message" rows="4" placeholder="Ej: Necesito una página para mi negocio de..."></textarea>
+
+      <button type="submit" class="btn btn-whatsapp btn-block">
+        <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#top" class="brand brand-footer">
+      <!-- LOGO: reemplaza assets/logo.png por tu logo real -->
+      <img src="logowlcompany.png" alt="WL Company" class="brand-logo" onerror="this.src='assets/logo-placeholder.svg'">
+      <span class="brand-name">WL <strong>COMPANY</strong></span>
+    </a>
+    <p class="footer-tagline">Soluciones digitales que <span class="text-gradient">impulsan tu negocio</span></p>
+    <div class="footer-socials">
+      <a href="#" id="footer-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://instagram.com/wlcompanypage" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:wlcompanypage@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> WL Company. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<a href="#" id="float-whatsapp" class="float-whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
